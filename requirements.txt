@@ -1,0 +1,5 @@
+rubpy
+yt-dlp
+googlesearch-python
+requests
+aiohttp
